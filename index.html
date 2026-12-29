@@ -3,56 +3,121 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Tapflow Auto Clicker — Official developer website for user-configured Android touch automation, Privacy Policy, Support, and app-ads.txt." />
-  <title>Tapflow Auto Clicker — Official Developer Website</title>
+  <meta name="description" content="Lameck Bosire (Lametech) — Software Developer in Nairobi, Kenya. Creator of Tapflow Auto Clicker, SellHub Shop, and Imeka." />
+  <title>Lameck Bosire • Lametech | Tapflow Developer Website</title>
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #0b1120; color: #f1f5f9; margin: 0; padding: 40px 18px 64px; line-height: 1.6; }
-    main { max-width: 760px; margin: 0 auto; background: #111827; border-radius: 22px; padding: 34px; border: 1px solid #1e293b; box-shadow: 0 20px 50px rgba(0,0,0,0.45); }
-    .badge { display: inline-block; background: rgba(56,189,248,0.14); color: #38bdf8; border: 1px solid rgba(56,189,248,0.35); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.4px; }
-    h1 { margin: 14px 0 8px; font-size: 2rem; color: #ffffff; letter-spacing: -0.5px; }
-    h2 { margin-top: 28px; font-size: 1.15rem; color: #e2e8f0; border-bottom: 1px solid #1e293b; padding-bottom: 8px; }
-    p, li { color: #cbd5e1; font-size: 0.96rem; }
-    .cta { display: inline-block; margin-top: 12px; background: #2563eb; color: #ffffff; padding: 11px 20px; border-radius: 12px; font-weight: 700; text-decoration: none; }
-    .cta:hover { background: #1d4ed8; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 14px; }
-    .card { background: #0f172a; border: 1px solid #1e293b; border-radius: 14px; padding: 16px; }
-    .card strong { display: block; color: #f8fafc; margin-bottom: 4px; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top left, rgba(21,94,239,0.18), transparent 40%),
+                  radial-gradient(circle at bottom right, rgba(236,72,153,0.15), transparent 40%),
+                  #040d21;
+      color: #f1f5f9;
+      margin: 0;
+      padding: 36px 18px 64px;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      background: rgba(11, 18, 32, 0.92);
+      border-radius: 24px;
+      padding: 36px;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    }
+    .topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .brand { font-weight: 800; font-size: 1.05rem; letter-spacing: -0.2px; color: #ffffff; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(21,94,239,0.16); color: #60a5fa;
+      border: 1px solid rgba(59,130,246,0.35);
+      padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    }
+    h1 { margin: 8px 0 10px; font-size: 2.2rem; color: #ffffff; letter-spacing: -0.6px; line-height: 1.15; }
+    .grad { background: linear-gradient(90deg, #3b82f6, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    h2 { margin-top: 32px; font-size: 1.15rem; color: #e2e8f0; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 8px; }
+    p, li { color: #94a3b8; font-size: 0.96rem; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 18px; }
+    .stat { background: #071226; border: 1px solid rgba(255,255,255,0.06); border-radius: 14px; padding: 14px; text-align: center; }
+    .stat strong { display: block; font-size: 1.4rem; color: #ffffff; }
+    .stat span { font-size: 0.78rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 14px; }
+    .card { background: #071226; border: 1px solid rgba(255,255,255,0.07); border-radius: 16px; padding: 18px; }
+    .card .tag { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; color: #f472b6; letter-spacing: 0.5px; }
+    .card strong { display: block; color: #ffffff; font-size: 1.05rem; margin: 4px 0 6px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .cta { display: inline-block; background: linear-gradient(90deg, #155eef, #2563eb); color: #ffffff; padding: 11px 20px; border-radius: 12px; font-weight: 700; text-decoration: none; }
+    .cta:hover { opacity: 0.92; text-decoration: none; }
+    .btn-sec { display: inline-block; border: 1px solid rgba(255,255,255,0.16); color: #e2e8f0; padding: 11px 18px; border-radius: 12px; font-weight: 600; text-decoration: none; }
+    .btn-sec:hover { background: rgba(255,255,255,0.05); text-decoration: none; }
     a { color: #34d399; text-decoration: none; font-weight: 600; }
     a:hover { text-decoration: underline; }
-    footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid #1e293b; font-size: 0.86rem; color: #94a3b8; }
+    footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.85rem; color: #64748b; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
   </style>
 </head>
 <body>
   <main>
-    <span class="badge">ANDROID UTILITY • COM.TAPFLOW.TAPFLOW</span>
-    <h1>Tapflow Auto Clicker</h1>
-    <p>Tapflow is an Android touch automation utility developed by <strong>Lameck Bosire</strong>. It lets users configure custom tap intervals, multi-point sequences, and synchronized touch points through a lightweight floating controller.</p>
-    <a class="cta" href="https://play.google.com/store/apps/details?id=com.tapflow.tapflow" target="_blank" rel="noopener">Get Tapflow on Google Play</a>
-
-    <h2>Key Features</h2>
-    <div class="grid">
-      <div class="card"><strong>Single &amp; Multi-Point Taps</strong>Custom intervals, tap counts, and durations configured directly by the user.</div>
-      <div class="card"><strong>Floating Controller</strong>Quickly start, pause, add points, or close the overlay over other apps.</div>
-      <div class="card"><strong>Gesture-Only Accessibility</strong>Uses Android AccessibilityService solely to dispatch configured touch gestures without reading screen content.</div>
+    <div class="topbar">
+      <span class="brand">Lametech • Lameck Bosire</span>
+      <span class="badge">NAIROBI, KENYA • ANDROID &amp; WEB DEVELOPER</span>
     </div>
 
-    <h2>Developer &amp; Support</h2>
+    <h1>Building <span class="grad">Digital Experiences</span> That Make an Impact.</h1>
+    <p>I&apos;m <strong>Lameck Bosire</strong>, a Software Developer with 4+ years of experience building Android utilities, modern web applications, e-commerce platforms, and business software solutions under <strong>Lametech</strong>.</p>
+
+    <div class="actions">
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.tapflow.tapflow" target="_blank" rel="noopener">Tapflow on Google Play</a>
+      <a class="btn-sec" href="https://github.com/Bosah3064" target="_blank" rel="noopener">GitHub @Bosah3064</a>
+      <a class="btn-sec" href="mailto:lame3064@gmail.com">Contact Developer</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><strong>4+</strong><span>Years Experience</span></div>
+      <div class="stat"><strong>4+</strong><span>Shipped Products</span></div>
+      <div class="stat"><strong>Nairobi</strong><span>Kenya</span></div>
+    </div>
+
+    <h2>Featured Apps &amp; Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Android Utility • com.tapflow.tapflow</span>
+        <strong>Tapflow Auto Clicker</strong>
+        Customizable single-point, multi-point, and sync touch automation with floating controls and gesture-only Accessibility support.
+      </div>
+      <div class="card">
+        <span class="tag">E-Commerce Platform</span>
+        <strong>SellHub Shop</strong>
+        Full-stack online retail ecosystem built with Next.js, React, and Node.js. <br /><a href="https://sellhubshop.co.ke/" target="_blank" rel="noopener">sellhubshop.co.ke ↗</a>
+      </div>
+      <div class="card">
+        <span class="tag">Web Application</span>
+        <strong>Imeka</strong>
+        Responsive modern web application engineered with React &amp; Tailwind CSS. <br /><a href="https://imeka1.com/" target="_blank" rel="noopener">imeka1.com ↗</a>
+      </div>
+    </div>
+
+    <h2>Developer Contact</h2>
     <ul>
-      <li><strong>Developer:</strong> Lameck Bosire</li>
-      <li><strong>Support Email:</strong> <a href="mailto:support@tapflow.app">support@tapflow.app</a></li>
-      <li><strong>Package ID:</strong> com.tapflow.tapflow</li>
+      <li><strong>Developer / Studio:</strong> Lameck Bosire (Lametech)</li>
+      <li><strong>Developer Email:</strong> <a href="mailto:lame3064@gmail.com">lame3064@gmail.com</a></li>
+      <li><strong>Tapflow App Support:</strong> <a href="mailto:support@tapflow.app">support@tapflow.app</a></li>
+      <li><strong>Phone:</strong> <a href="tel:+254790397468">+254 790 397 468</a></li>
+      <li><strong>Location:</strong> Nairobi, Kenya</li>
     </ul>
 
-    <h2>Legal &amp; Verification Links</h2>
+    <h2>Tapflow App Legal &amp; Ad Verification</h2>
     <ul>
-      <li><a href="https://bosah3064.github.io/Tapflow-privacy-and-delete/privacy.html">Privacy Policy</a></li>
+      <li><a href="https://bosah3064.github.io/Tapflow-privacy-and-delete/privacy.html">Tapflow Privacy Policy</a></li>
       <li><a href="https://bosah3064.github.io/Tapflow-privacy-and-delete/delete-account.html">Account &amp; Data Deletion</a></li>
       <li><a href="/app-ads.txt">Authorized Sellers (app-ads.txt)</a></li>
     </ul>
 
-    <footer>© 2026 Tapflow • Lameck Bosire • All rights reserved.</footer>
+    <footer>
+      <span>© 2026 Lameck Bosire • Lametech</span>
+      <span>Built in Nairobi, Kenya</span>
+    </footer>
   </main>
 </body>
 </html>
